@@ -21,3 +21,5 @@ Cycle of Life:
 
 Control(Skill, Attitude, Knowledge) (MY- thoughts, mind, action) -> Influence by loved ones -> No Control
 
+
+
