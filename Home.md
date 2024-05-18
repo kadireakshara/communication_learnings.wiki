@@ -20,6 +20,11 @@ Thoughts->Actions->Habit->Character->Destiny
 
 Control(Skill, Attitude, Knowledge) (MY- thoughts, mind, action) -> Influence by loved ones -> No Control (war, politics, someone else's decision)
 
+# Hybrid Communication:
+1) Synchronous - Synchronous communication happens when messages can only be exchanged in real time. It requires that the transmitter and receiver are present in the same time and/or space. Examples of synchronous communication are phone calls or video meetings.
+2) Asynchronous - Asynchronous communication is any type of communication where two people aren't expected to be present and available at the exact same time. Basically, this means that when you send an asynchronous message, you don't expect an immediate response. And it's highly impactful.
+
+# Johari Window:
 
 
 
