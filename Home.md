@@ -15,4 +15,9 @@ Learnings can happen in 4 different stages which include:
 Active listening is important:
 Thoughts->Actions->Habit->Character->Destiny
 
-Cycle of Life:
+Cycle of Life: 
+![image](https://github.com/kadireakshara/communication_learnings/assets/165902437/3c17ef5b-2eec-4b7d-87bb-5822062745d1)
+
+
+Control(Skill, Attitude, Knowledge) (MY- thoughts, mind, action) -> Influence by loved ones -> No Control
+
