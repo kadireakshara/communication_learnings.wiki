@@ -14,6 +14,7 @@ Welcome to the communication_learnings wiki!
 
 # Active listening is important:
 Thoughts->Actions->Habit->Character->Destiny
+Ideal time is to find it as an habit in 4-5 years.
 
 # Cycle of Life: 
 ![image](https://github.com/kadireakshara/communication_learnings/assets/165902437/3c17ef5b-2eec-4b7d-87bb-5822062745d1)
@@ -31,6 +32,8 @@ Control(Skill, Attitude, Knowledge) (MY- thoughts, mind, action) -> Influence by
 Always better to be in the 1st window: Open Area in the corporate life 
 
 # It is not the most strongest nor most intelligent of the species that will survive, it is the one most adaptable to change.
+
+
 
 
 
