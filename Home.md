@@ -26,6 +26,12 @@ Control(Skill, Attitude, Knowledge) (MY- thoughts, mind, action) -> Influence by
 
 # Johari Window:
 
+![image](https://github.com/kadireakshara/communication_learnings/assets/165902437/d658bbaf-a14c-42fe-8920-45967b5f1271)
+
+Always better to be in the 1st window: Open Area in the corporate life 
+
+# It is not the most strongest nor most intelligent of the species that will survive, it is the one most adaptable to change.
+
 
 
 
